@@ -1,1 +1,1 @@
-https://images-static.nykaa.com/media/catalog/product/e/b/ebfc707nykshaya00023_4.jpg
+https://youtu.be/PFq2AxrHQEQ
